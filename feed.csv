@@ -1,4 +1,4 @@
-id,title,description,availability,condition,price,link,image_link,additional_image_link,brand
+id,title,description,availability,condition,price,link,image_link,additional_image_link,brand,custom_label_0,custom_label_1,custom_label_2
 nobe-parc,NoBe PARC · Miami Beach · a partir de US$ 540 mil,"NoBe PARC, North Beach, Miami Beach
 
 Para quem é
@@ -50,11 +50,11 @@ O que está mudando por perto
 Ao lado do prédio, a prefeitura de Miami Beach aprovou em 07/2026 o projeto revisado do 72 Street Community Complex, com piscina, campo, academia e biblioteca (cerca de US$ 54 milhões do GO Bond), ainda sem data de início das obras. Miami é o mercado nº 1 dos EUA para o comprador estrangeiro, com o Brasil entre os 5 primeiros países (MIAMI Realtors, 01/2026).
 
 Saiba mais: https://www.musarealty.com/new-development/nobe-parc
-Falar com a Patrícia: https://wa.me/13053516059",in stock,new,540000 USD,https://www.musarealty.com/new-development/nobe-parc,https://musarealty1.github.io/lojinha/fotos/nobe-parc/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/nobe-parc/02-vista-aerea-north-beach.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/03-piscina-nivel-5.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/04-beach-club-na-praia.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/05-rooftop.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/06-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/07-sala-mobiliada.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/08-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/09-quarto.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/10-banheiro.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,new,540000 USD,https://www.musarealty.com/new-development/nobe-parc,https://musarealty1.github.io/lojinha/fotos/nobe-parc/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/nobe-parc/02-vista-aerea-north-beach.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/03-piscina-nivel-5.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/04-beach-club-na-praia.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/05-rooftop.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/06-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/07-sala-mobiliada.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/08-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/09-quarto.jpg,https://musarealty1.github.io/lojinha/fotos/nobe-parc/10-banheiro.jpg",Musa Realty,Rentabilidade,Lançamento,Casa de férias
 beach-house,Beach House · SoLé Mia · a partir de US$ 855 mil,"Beach House by Turnberry, SoLé Mia, North Miami
 
 Para quem é
-Família que quer morar ou ter uma segunda casa com vida de resort todos os dias, e investidor que busca patrimônio em dólar dentro de uma comunidade planejada em plena formação, assinada pelos criadores de Aventura.
+Família que quer morar ou ter uma segunda casa com vida de resort todos os dias, e investidor que busca patrimônio em dólar dentro de uma comunidade planejada em plena formação, da Turnberry, que ajudou a criar Aventura.
 
 Posicionamento
 Luxo, numa expressão mais leve e descontraída: alto padrão para viver, não apenas para admirar.
@@ -72,8 +72,8 @@ Residências
 1 quarto + lavabo a partir de US$ 855.000 (818 sq ft, 76 m²)
 1 quarto + den a partir de US$ 900.000 (1.067 a 1.094 sq ft, 99 a 102 m²)
 2 quartos a partir de US$ 1.125.000 (1.152 a 1.281 sq ft, 107 a 119 m²)
-2 quartos + den a partir de US$ 1.355.000 (1.428 a 1.555 sq ft, 133 a 144 m²)
-3 quartos + den a partir de US$ 1.995.000 (2.012 a 2.044 sq ft, 187 a 190 m²)
+2 quartos + den a partir de US$ 1.480.000 (1.428 a 1.555 sq ft, 133 a 144 m²)
+3 quartos + den a partir de US$ 2.345.000 (2.012 a 2.044 sq ft, 187 a 190 m²)
 Coberturas de 3 e 4 quartos: sob consulta.
 
 Entregue totalmente acabado: piso em travertino, limestone ou porcelanato amadeirado, cozinha italiana Italkraft com Sub-Zero e Wolf, banheiro com banheira e chuveiro amplo, lavadora e secadora, varandas envolventes com guarda-corpo de vidro e pé-direito de 9'9"" (cerca de 3 m), acima de 11 pés nas coberturas.
@@ -81,10 +81,16 @@ Entregue totalmente acabado: piso em travertino, limestone ou porcelanato amadei
 Lazer
 Piscina e deck de frente para a laguna com cabanas e cozinhas gourmet, piscina semiolímpica e jacuzzi no 8º andar com vista para o Oleta River State Park, academia Technogym com sala de yoga, spa com duas salas de tratamento, sauna e steam, pavilhão de bem-estar com piscinas quente e fria, simulador de golfe, coworking com salas de reunião, salão de eventos, cinema, sala de jogos, brinquedoteca, pet spa e concierge de bem-estar e longevidade.
 
-Investimento
-Patrimônio em dólar numa comunidade de 184 acres que a Turnberry e a LeFrak estão construindo como ""a nova Aventura"". Peça a simulação de pagamentos e de aluguel (ROI) da unidade que você escolher.
+Pagamento suave
+5% na reserva, mais 5% na assinatura do contrato (dezembro de 2026 ou janeiro de 2027), 10% 60 dias depois, 10% no início da obra, 10% na estrutura pronta e 60% na entrega, à vista ou financiado em até 30 anos.
 
-Tabela de outubro de 2026. Preços e disponibilidade sujeitos a alteração sem aviso.
+Locação e condomínio
+Locação mínima de 30 dias, até 6 vezes por ano: ideal como casa de férias. Condomínio de US$ 1,49 por sq ft ao mês.
+
+Investimento
+Patrimônio em dólar numa comunidade de 184 acres que a Turnberry e a LeFrak estão construindo como ""a nova Aventura"". Peça a simulação de pagamentos da unidade que você escolher.
+
+Primeira tabela de pré-lançamento (11/02/2026). Preços e disponibilidade sujeitos a alteração sem aviso.
 
 Fale com a Patrícia Musa: simulação de rentabilidade e visita à galeria de vendas do Beach House no SoLé Mia.
 
@@ -92,7 +98,39 @@ O que está mudando por perto
 A SoLé Mia é uma comunidade de 184 acres da LeFrak e da Turnberry, com mais de US$ 1 bilhão investido. Dentro dela, o UHealth SoLé Mia Medical Center, da Universidade de Miami, abriu em 09/2025: 7 andares, mais de 110 consultórios, 10 salas cirúrgicas, Sylvester e Bascom Palmer.
 
 Saiba mais: https://www.musarealty.com/new-developments
-Falar com a Patrícia: https://wa.me/13053516059",in stock,new,855000 USD,https://www.musarealty.com/new-developments,https://musarealty1.github.io/lojinha/fotos/beach-house/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/beach-house/02-chegada-porte-cochere.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/03-vista-por-do-sol.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/04-vista-aerea-sole-mia.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/05-uhealth-sole-mia.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/06-laguna.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/07-beach-club-laguna.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/08-sala.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/09-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/10-banheiro.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,new,855000 USD,https://www.musarealty.com/new-developments,https://musarealty1.github.io/lojinha/fotos/beach-house/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/beach-house/02-chegada-porte-cochere.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/03-vista-por-do-sol.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/04-vista-aerea-sole-mia.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/05-uhealth-sole-mia.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/06-laguna.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/07-beach-club-laguna.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/08-sala.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/09-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/beach-house/10-banheiro.jpg",Musa Realty,Casa de férias,Lançamento,Moradia
+one-park-tower,ONE Park Tower · SoLé Mia · pronto · a partir de US$ 985 mil,"ONE Park Tower by Turnberry, SoLé Mia, North Miami
+
+Para quem é
+Família que quer morar já, sem esperar obra, e quem procura uma casa de férias em Miami com vida de resort: o prédio está pronto para morar.
+
+O diferencial
+Torre pronta de frente para a Crystal Lagoon® de 7 acres, própria para nadar, com Beach Club, paddle, caiaque e vôlei de praia. Dentro da SoLé Mia, o bairro planejado da Turnberry e da LeFrak entre Aventura e a Biscayne Bay, com 37 acres de áreas verdes, trilhas, escola e o centro médico UHealth da Universidade de Miami.
+
+Projeto
+Incorporação Turnberry. Arquitetura Arquitectonica. Interiores Meyer Davis Studio. 33 andares, com três andares de coberturas.
+
+Residências disponíveis (tabela de 12/09/2026)
+1 quarto a partir de US$ 985.000 (962 sq ft, 89 m²)
+1 quarto + den a partir de US$ 1.045.000 (1.083 sq ft, 101 m²)
+2 quartos + den a partir de US$ 1.675.000 (1.462 sq ft, 136 m²)
+3 quartos + den a partir de US$ 2.410.000 (2.131 sq ft, 198 m², vista para o oceano)
+Coberturas de US$ 1.845.000 a US$ 7.993.100 (Upper Penthouse de 5.075 sq ft)
+
+Entregue acabado: piso, cozinha italiana Italkraft com Sub-Zero e Wolf, lavadora e secadora, varandas amplas com guarda-corpo de vidro e pé-direito acima de 3 m.
+
+Lazer
+Beach Club na lagoa, piscina no térreo e deck social no 6º andar com piscina e spa, academia com estúdios de yoga, spinning e pilates, spa com sauna e vapor, simulador de golfe, padel e pickleball, salão de festas, sala de jogos, coworking, café para moradores, playground e espaço pet.
+
+Pagamento
+Prédio pronto: entrada e saldo à vista ou financiado, conforme aprovação do banco. Peça a simulação da unidade que você escolher.
+
+A tabela de preços é atualizada pelo incorporador em tempo real. Preços e disponibilidade sujeitos a alteração sem aviso.
+
+Fale com a Patrícia Musa: visita ao ONE Park Tower e à SoLé Mia.
+
+Saiba mais: https://www.musarealty.com/new-developments
+Falar com a Patrícia: https://wa.me/13053516059",in stock,new,985000 USD,https://www.musarealty.com/new-developments,https://musarealty1.github.io/lojinha/fotos/one-park-tower/01-fachada-lagoa.jpg,"https://musarealty1.github.io/lojinha/fotos/one-park-tower/02-vista-aerea.jpg,https://musarealty1.github.io/lojinha/fotos/one-park-tower/03-piscina.jpg,https://musarealty1.github.io/lojinha/fotos/one-park-tower/04-externa.jpg,https://musarealty1.github.io/lojinha/fotos/one-park-tower/05-externa-2.jpg,https://musarealty1.github.io/lojinha/fotos/one-park-tower/06-living.jpg,https://musarealty1.github.io/lojinha/fotos/one-park-tower/07-interior.jpg,https://musarealty1.github.io/lojinha/fotos/one-park-tower/08-social-lounge.jpg,https://musarealty1.github.io/lojinha/fotos/one-park-tower/09-party-room.jpg,https://musarealty1.github.io/lojinha/fotos/one-park-tower/10-academia.jpg",Musa Realty,Casa de férias,Pronto para morar,Moradia
 origin-artefacto,"Origin by Artefacto · Bay Harbor · desde US$ 4,1 mi","Origin Residences by Artefacto, Bay Harbor Islands
 
 Para quem é
@@ -122,7 +160,7 @@ Pagamento
 Tabela de 10/09/2026. Preços e disponibilidade sujeitos a alteração.
 
 Saiba mais: https://www.musarealty.com/new-development/origin-residences-by-artefacto
-Falar com a Patrícia: https://wa.me/13053516059",in stock,new,4097950 USD,https://www.musarealty.com/new-development/origin-residences-by-artefacto,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/origin-artefacto/02-marina-privativa.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/03-vista-canal.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/04-rooftop.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/05-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/06-club-room.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/07-sala.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/08-terraco.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/09-suite.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/10-banheiro.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,new,4097950 USD,https://www.musarealty.com/new-development/origin-residences-by-artefacto,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/origin-artefacto/02-marina-privativa.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/03-vista-canal.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/04-rooftop.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/05-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/06-club-room.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/07-sala.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/08-terraco.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/09-suite.jpg,https://musarealty1.github.io/lojinha/fotos/origin-artefacto/10-banheiro.jpg",Musa Realty,Ultra luxo,Lançamento,Moradia
 jem-residences,JEM · Downtown Miami · a partir de US$ 632 mil,"JEM Private Residences, Miami Worldcenter, Downtown Miami
 
 Para quem é
@@ -161,7 +199,7 @@ O que está mudando por perto
 A nova Signature Bridge da I-395, que liga a I-95 a Miami Beach pelo centro, está em obra, com conclusão prevista pelo FDOT para o fim de 2029. Em Wynwood, a Carnegie Mellon recebeu US$ 2 bilhões de Ken Griffin para o CMU Miami, um campus de 35 acres para mais de 3.500 alunos, sujeito a aprovações. O Aeroporto de Miami amplia o Concourse K (6 portões, US$ 600 milhões, previsto para 2029) e anunciou o Concourse D (17 portões, US$ 1 bilhão). O PortMiami bateu o recorde mundial: 10,5 milhões de passageiros de cruzeiro no ano fiscal de 2026.
 
 Saiba mais: https://www.musarealty.com/new-development/jem-residences
-Falar com a Patrícia: https://wa.me/13053516059",in stock,new,632400 USD,https://www.musarealty.com/new-development/jem-residences,https://musarealty1.github.io/lojinha/fotos/jem-residences/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/jem-residences/02-localizacao-downtown.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/03-porte-cochere.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/04-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/05-piscina.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/06-lounge.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/07-brinquedoteca.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/08-sala.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/09-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/10-quarto.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,new,632400 USD,https://www.musarealty.com/new-development/jem-residences,https://musarealty1.github.io/lojinha/fotos/jem-residences/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/jem-residences/02-localizacao-downtown.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/03-porte-cochere.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/04-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/05-piscina.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/06-lounge.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/07-brinquedoteca.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/08-sala.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/09-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/jem-residences/10-quarto.jpg",Musa Realty,Moradia,Lançamento,
 house-of-wellness,House of Wellness · Brickell · desde US$ 436 mil,"The House of Wellness, Brickell
 
 Para quem é
@@ -197,7 +235,7 @@ O que está mudando por perto
 Brickell recebe a nova sede da Citadel, de Ken Griffin, em 1201 Brickell Bay Drive (cerca de US$ 2,5 bilhões, em obra), e a Palantir mudou a sede para Miami em 02/2026. O Aeroporto de Miami amplia o Concourse K (6 portões, US$ 600 milhões, previsto para 2029) e anunciou o Concourse D (17 portões, US$ 1 bilhão).
 
 Saiba mais: https://www.musarealty.com/new-development/the-house-of-wellness
-Falar com a Patrícia: https://wa.me/13053516059",in stock,new,435900 USD,https://www.musarealty.com/new-development/the-house-of-wellness,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/house-of-wellness/02-torre-em-brickell.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/03-vista-por-do-sol.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/04-rooftop-vista-baia.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/05-piscina-rooftop.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/06-academia.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/07-hammam.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/08-coworking.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/09-apartamento.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/10-cozinha.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,new,435900 USD,https://www.musarealty.com/new-development/the-house-of-wellness,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/house-of-wellness/02-torre-em-brickell.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/03-vista-por-do-sol.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/04-rooftop-vista-baia.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/05-piscina-rooftop.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/06-academia.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/07-hammam.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/08-coworking.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/09-apartamento.jpg,https://musarealty1.github.io/lojinha/fotos/house-of-wellness/10-cozinha.jpg",Musa Realty,Rentabilidade,Lançamento,
 bentley-residences,"Bentley Residences · Sunny Isles · desde US$ 5,8 mi","Bentley Residences, Sunny Isles Beach
 
 Para quem é
@@ -231,7 +269,7 @@ Pagamento
 Tabela de dezembro de 2026. Preços e disponibilidade sujeitos a alteração sem aviso.
 
 Saiba mais: https://www.musarealty.com/new-development/bentley-residences
-Falar com a Patrícia: https://wa.me/13053516059",in stock,new,5800000 USD,https://www.musarealty.com/new-development/bentley-residences,https://musarealty1.github.io/lojinha/fotos/bentley-residences/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/bentley-residences/02-torre-na-praia.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/03-entrada.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/04-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/05-cinema.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/06-garagem-privativa.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/07-piscina-privativa.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/08-sala.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/09-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/10-suite.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,new,5800000 USD,https://www.musarealty.com/new-development/bentley-residences,https://musarealty1.github.io/lojinha/fotos/bentley-residences/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/bentley-residences/02-torre-na-praia.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/03-entrada.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/04-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/05-cinema.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/06-garagem-privativa.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/07-piscina-privativa.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/08-sala.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/09-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/bentley-residences/10-suite.jpg",Musa Realty,Ultra luxo,Lançamento,Casa de férias
 ora-by-casa-tua,ORA by Casa Tua · Brickell · desde US$ 959 mil,"ORA by Casa Tua, Brickell
 
 Para quem é
@@ -271,7 +309,7 @@ O que está mudando por perto
 Brickell recebe a nova sede da Citadel, de Ken Griffin, em 1201 Brickell Bay Drive (cerca de US$ 2,5 bilhões, em obra), e a Palantir mudou a sede para Miami em 02/2026. Miami é o mercado nº 1 dos EUA para o comprador estrangeiro (MIAMI Realtors, 01/2026).
 
 Saiba mais: https://www.musarealty.com/new-developments
-Falar com a Patrícia: https://wa.me/13053516059",in stock,new,958900 USD,https://www.musarealty.com/new-developments,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/02-chegada.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/03-vista-brickell.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/04-bosco-parque-suspenso.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/05-bosco-noite.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/06-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/07-terra-mercado.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/08-vento-rooftop.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/09-vento-bar-piscina.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/10-lounge.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,new,958900 USD,https://www.musarealty.com/new-developments,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/02-chegada.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/03-vista-brickell.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/04-bosco-parque-suspenso.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/05-bosco-noite.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/06-lobby.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/07-terra-mercado.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/08-vento-rooftop.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/09-vento-bar-piscina.jpg,https://musarealty1.github.io/lojinha/fotos/ora-by-casa-tua/10-lounge.jpg",Musa Realty,Rentabilidade,Lançamento,
 lyfe-resort-1410,Lyfe Resort #1410 · Hollywood · frente mar · US$ 565 mil,"Lyfe Resort & Residences #1410, Hollywood Beach (exclusivo Musa Realty)
 
 Para quem é
@@ -297,7 +335,7 @@ Pagamento à vista ou financiado. Peça a simulação de rentabilidade.
 MLS A12126483. Informações sujeitas a alteração.
 
 Saiba mais: https://www.musarealty.com/search?q=A12126483
-Falar com a Patrícia: https://wa.me/13053516059",in stock,used,565000 USD,https://www.musarealty.com/search?q=A12126483,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/01-vista-praia.jpg,"https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/02-vista-intracoastal.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/03-varanda.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/04-sala.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/05-sala-integrada.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/06-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/07-jantar.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/08-quarto.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/09-quarto-2.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/10-banheiro.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,used,565000 USD,https://www.musarealty.com/search?q=A12126483,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/01-vista-praia.jpg,"https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/02-vista-intracoastal.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/03-varanda.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/04-sala.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/05-sala-integrada.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/06-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/07-jantar.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/08-quarto.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/09-quarto-2.jpg,https://musarealty1.github.io/lojinha/fotos/lyfe-resort-1410/10-banheiro.jpg",Musa Realty,Rentabilidade,Listing,
 echo-aventura-603,"Echo Aventura #603 · 3 quartos + den · US$ 1,475 mi","Echo Aventura #603, Aventura (exclusivo Musa Realty)
 
 Para quem é
@@ -321,7 +359,7 @@ Condomínio de US$ 3.200 por mês. IPTU de US$ 18.835 (2024).
 MLS A11885273. Informações sujeitas a alteração.
 
 Saiba mais: https://www.musarealty.com/search?q=A11885273
-Falar com a Patrícia: https://wa.me/13053516059",in stock,used,1475000 USD,https://www.musarealty.com/search?q=A11885273,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/02-vista-aerea.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/03-localizacao.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/04-piscina.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/05-vista-intracoastal.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/06-terraco.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/07-sala.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/08-sala-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/09-suite.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/10-quarto.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,used,1475000 USD,https://www.musarealty.com/search?q=A11885273,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/02-vista-aerea.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/03-localizacao.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/04-piscina.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/05-vista-intracoastal.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/06-terraco.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/07-sala.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/08-sala-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/09-suite.jpg,https://musarealty1.github.io/lojinha/fotos/echo-aventura-603/10-quarto.jpg",Musa Realty,Moradia,Listing,
 icon-brickell-3711,Icon Brickell #3711 · W Miami · US$ 677 mil,"Icon Brickell, Torre 3 (W Miami), #3711, Brickell (exclusivo Musa Realty)
 
 Para quem é
@@ -345,7 +383,7 @@ Condomínio de US$ 1.492 por mês (inclui internet, TV a cabo e água). IPTU de 
 MLS A11848857. Informações sujeitas a alteração.
 
 Saiba mais: https://www.musarealty.com/search?q=A11848857
-Falar com a Patrícia: https://wa.me/13053516059",in stock,used,677000 USD,https://www.musarealty.com/search?q=A11848857,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/01-vista-rio-e-piscina.jpg,"https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/02-vista-rio-miami.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/03-varanda.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/04-sala.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/05-sala-2.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/06-sala-3.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/07-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/08-cozinha-2.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/09-quarto.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/10-quarto-2.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,used,677000 USD,https://www.musarealty.com/search?q=A11848857,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/01-vista-rio-e-piscina.jpg,"https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/02-vista-rio-miami.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/03-varanda.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/04-sala.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/05-sala-2.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/06-sala-3.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/07-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/08-cozinha-2.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/09-quarto.jpg,https://musarealty1.github.io/lojinha/fotos/icon-brickell-3711/10-quarto-2.jpg",Musa Realty,Moradia,Listing,
 trump-tower-i-2305-aluguel,Trump Tower I #2305 · aluguel · US$ 6.000/mês,"Aluguel: Trump Tower I #2305, Sunny Isles Beach (exclusivo Musa Realty)
 
 US$ 6.000 por mês, mobiliado.
@@ -362,7 +400,7 @@ Aluguel inclui condomínio, manutenção da piscina e água. Entrada com primeir
 MLS A12000070. Informações sujeitas a alteração.
 
 Saiba mais: https://www.musarealty.com/search?q=A12000070
-Falar com a Patrícia: https://wa.me/13053516059",in stock,used,6000 USD,https://www.musarealty.com/search?q=A12000070,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/01-praia.jpg,"https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/02-vista-varanda.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/03-vista-aerea.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/04-sala.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/05-jantar.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/06-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/07-cozinha-2.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/08-quarto.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/09-banheiro-master.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/10-banheiro.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,used,6000 USD,https://www.musarealty.com/search?q=A12000070,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/01-praia.jpg,"https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/02-vista-varanda.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/03-vista-aerea.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/04-sala.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/05-jantar.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/06-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/07-cozinha-2.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/08-quarto.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/09-banheiro-master.jpg,https://musarealty1.github.io/lojinha/fotos/trump-tower-i-2305-aluguel/10-banheiro.jpg",Musa Realty,Aluguel,Listing,
 vizcayne-south-1109-aluguel,Vizcayne South #1109 · aluguel · Downtown Miami,"Aluguel: Vizcayne South #1109, Downtown Miami (exclusivo Musa Realty)
 
 US$ 4.000 por mês, mobiliado.
@@ -382,4 +420,4 @@ O que está mudando por perto
 A nova Signature Bridge da I-395 está em obra, com conclusão prevista pelo FDOT para o fim de 2029. Em Wynwood, a Carnegie Mellon vai construir o CMU Miami, um campus de 35 acres, com doação de US$ 2 bilhões de Ken Griffin, sujeito a aprovações.
 
 Saiba mais: https://www.musarealty.com/search?q=A11988789
-Falar com a Patrícia: https://wa.me/13053516059",in stock,used,4000 USD,https://www.musarealty.com/search?q=A11988789,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/02-vista-bayside.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/03-varanda.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/04-piscina.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/05-academia.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/06-sala.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/07-sala-2.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/08-jantar.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/09-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/10-quarto.jpg",Musa Realty
+Falar com a Patrícia: https://wa.me/13053516059",in stock,used,4000 USD,https://www.musarealty.com/search?q=A11988789,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/01-fachada.jpg,"https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/02-vista-bayside.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/03-varanda.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/04-piscina.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/05-academia.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/06-sala.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/07-sala-2.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/08-jantar.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/09-cozinha.jpg,https://musarealty1.github.io/lojinha/fotos/vizcayne-south-1109-aluguel/10-quarto.jpg",Musa Realty,Aluguel,Listing,
